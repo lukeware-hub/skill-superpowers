@@ -1,0 +1,16 @@
+{
+  "name": "skill-superpowers",
+  "owner": {
+    "name": "lukeware-hub"
+  },
+  "plugins": [
+    {
+      "name": "skill-superpowers",
+      "source": "./",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "skill-superpowers: Five Superpowers skills (debugging, verification, TDD, brainstorming, writing plans) that load only when you call them by name: no session hook, no auto-invocation, no subagents."
+  }
+}
